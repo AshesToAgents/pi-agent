@@ -1,5 +1,7 @@
 .idea/
 .pi/
+cache/
+install/
 git/
 npm/
 bin/
@@ -16,3 +18,4 @@ models-store.json
 vision-proxy.json
 mcp.json
 mcp-auth.json
+crashes.json
