@@ -8,12 +8,14 @@ bin/
 sessions/
 data/
 models.json
+model-aliases.json
 auth.json
 trust.json
 web-tools.json
 settings.json
 agent-browser.json
 pi-session-share-config.json
+pi-caffeinate.json
 models-store.json
 vision-proxy.json
 mcp.json
